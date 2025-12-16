@@ -1,0 +1,168 @@
+GMM Clusters:
+
+Cluster 0:
+  - Afghanistan
+  - Bangladesh
+  - Benin
+  - Bhutan
+  - Burundi
+  - Cambodia
+  - Cameroon
+  - Comoros
+  - Ghana
+  - Guatemala
+  - Guinea-Bissau
+  - Haiti
+  - Honduras
+  - Kenya
+  - Liberia
+  - Madagascar
+  - Malawi
+  - Mozambique
+  - Myanmar
+  - Nepal
+  - Nigeria
+  - Papua New Guinea
+  - Rwanda
+  - Sierra Leone
+  - Solomon Islands
+  - Timor-Leste
+  - Togo
+  - Uganda
+  - Vanuatu
+  - Zambia
+  - Zimbabwe
+
+Cluster 1:
+  - Albania
+  - Algeria
+  - Argentina
+  - Armenia
+  - Azerbaijan
+  - Barbados
+  - Belarus
+  - Belize
+  - Bosnia and Herzegovina
+  - Botswana
+  - Brazil
+  - Brunei Darussalam
+  - Bulgaria
+  - Cabo Verde
+  - Chile
+  - Colombia
+  - Costa Rica
+  - Croatia
+  - Cuba
+  - Djibouti
+  - Dominican Republic
+  - Ecuador
+  - El Salvador
+  - Fiji
+  - Gabon
+  - Georgia
+  - Guyana
+  - India
+  - Indonesia
+  - Iraq
+  - Jamaica
+  - Jordan
+  - Kiribati
+  - Kuwait
+  - Lebanon
+  - Libya
+  - Malaysia
+  - Maldives
+  - Mauritius
+  - Mexico
+  - Mongolia
+  - Montenegro
+  - Morocco
+  - Namibia
+  - Nepal
+  - Nicaragua
+  - North Macedonia
+  - Oman
+  - Panama
+  - Paraguay
+  - Peru
+  - Philippines
+  - Portugal
+  - Romania
+  - Samoa
+  - Serbia
+  - Seychelles
+  - South Africa
+  - Sri Lanka
+  - Suriname
+  - Tajikistan
+  - Thailand
+  - Tonga
+  - Trinidad and Tobago
+  - Tunisia
+  - Uruguay
+  - Viet Nam
+
+Cluster 2:
+  - Angola
+  - Burkina Faso
+  - Cabo Verde
+  - Central African Republic
+  - Chad
+  - Equatorial Guinea
+  - Ethiopia
+  - Guinea
+  - Lesotho
+  - Liberia
+  - Mali
+  - Mauritania
+  - Niger
+  - Pakistan
+  - Papua New Guinea
+  - Senegal
+  - Sudan
+
+Cluster 3:
+  - Australia
+  - Austria
+  - Bahrain
+  - Belarus
+  - Belgium
+  - Canada
+  - China
+  - Cyprus
+  - Czechia
+  - Denmark
+  - Estonia
+  - Finland
+  - France
+  - Germany
+  - Greece
+  - Hungary
+  - Iceland
+  - Ireland
+  - Israel
+  - Italy
+  - Japan
+  - Kazakhstan
+  - Latvia
+  - Lithuania
+  - Luxembourg
+  - Malta
+  - Netherlands
+  - New Zealand
+  - Norway
+  - Poland
+  - Qatar
+  - Russian Federation
+  - Saudi Arabia
+  - Singapore
+  - Slovenia
+  - Spain
+  - Sweden
+  - Switzerland
+  - Ukraine
+  - United Arab Emirates
+  - United Kingdom
+  - United States
+  - Uzbekistan
+
