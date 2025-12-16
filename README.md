@@ -1,6 +1,3 @@
-# Data Mining Assignment 02 - Supervised and Unsupervised Learning
-
-
 ## Overview
 
 This project implements various machine learning techniques to analyze international socioeconomic data. The analysis includes regression models, classification models, and clustering techniques applied to country-level data from the World Bank and HDI datasets.
